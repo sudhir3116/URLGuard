@@ -1,0 +1,35 @@
+# Frontend
+node_modules/
+frontend/dist/
+dist/
+.vite/
+
+# Python caches & virtual environments
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+venv/
+venv311/
+backend/venv/
+backend/venv311/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Datasets & trained model artifacts (reproduce locally; excluded due to size)
+backend/dataset/
+backend/models/
+
+# Logs, OS files, and local database backups
+*.log
+.DS_Store
+*.db
+*.sqlite3
+*.bak
+database/backups/*.sql
+!database/backups/.gitkeep
