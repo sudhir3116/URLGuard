@@ -1,23 +1,21 @@
 # Alembic Migrations Directory
 
-This directory is reserved for **Alembic** schema migrations targeting the local
-MySQL database (`malicious_url_detection`) once SQLAlchemy ORM models (`User`
-and `Scan`) are implemented.
+This directory contains **Alembic** schema migrations targeting the local MySQL
+database (`malicious_url_detection`) for the `User` and `Scan` SQLAlchemy ORM
+models (`backend/migrations/versions/0001_initial_schema.py`).
 
-## Planned Setup (Next Task)
+## Apply Migrations
 
 ```bash
 cd backend
 source venv311/bin/activate
-pip install sqlalchemy pymysql alembic
-alembic init migrations
+alembic upgrade head
 ```
 
-After configuring `sqlalchemy.url` to read from `backend/.env` (never hardcode
-credentials in `alembic.ini`), generate and apply migrations with:
+## Create a New Migration
 
 ```bash
-alembic revision --autogenerate -m "initial schema"
+alembic revision --autogenerate -m "describe_change"
 alembic upgrade head
 ```
 
